@@ -1,0 +1,11 @@
+# User-specific files
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Build artifacts
+DerivedData/
+build/
+
+# Environment secrets
+.env

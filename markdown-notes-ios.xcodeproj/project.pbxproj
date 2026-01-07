@@ -102,6 +102,7 @@
 				A45873222F0EB6F1005B1E79 /* Sources */,
 				A45873232F0EB6F1005B1E79 /* Frameworks */,
 				A45873242F0EB6F1005B1E79 /* Resources */,
+				A458736F2F0F0061005B1E79 /* Copy .env */,
 			);
 			buildRules = (
 			);
@@ -255,6 +256,29 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		A458736F2F0F0061005B1E79 /* Copy .env */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(PROJECT_DIR)/.env",
+			);
+			name = "Copy .env";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(CONFIGURATION_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/.env",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\nENV_FILE=\"${PROJECT_DIR}/.env\"\nDESTINATION=\"${CONFIGURATION_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/.env\"\nif [ -f \"$ENV_FILE\" ]; then\n  echo \"Copying $ENV_FILE to bundle resources\"\n  mkdir -p \"$(dirname \"$DESTINATION\")\"\n  cp \"$ENV_FILE\" \"$DESTINATION\"\nelse\n  echo \"No .env file found at $ENV_FILE; skipping copy.\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXTargetDependency section */
 		A45873352F0EB6F5005B1E79 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -397,6 +421,14 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleURLTypes = (
+					{
+						CFBundleURLName = "com.vidwade.markdown-notes-ios.oauth";
+						CFBundleURLSchemes = (
+							"markdown-notes",
+						);
+					},
+				);
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +460,14 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleURLTypes = (
+					{
+						CFBundleURLName = "com.vidwade.markdown-notes-ios.oauth";
+						CFBundleURLSchemes = (
+							"markdown-notes",
+						);
+					},
+				);
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
